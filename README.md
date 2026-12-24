@@ -1,25 +1,24 @@
 # Secu Hosting
 
-Premium game server hosting for **Minecraft**, **FiveM**, **Rust**, Discord bots and VPS.
+Clean game server hosting site for **Minecraft**, **FiveM**, **Rust**, Discord bots and VPS.
 
-## Quick start
+## Features
+- Specific packages for Minecraft / FiveM / Rust
+- Clean dark UI
+- Panel option removed from navigation
+- Ready for the purple server shield logo
 
+## Setup
 ```bash
 npm install
 cp .env.example .env.local
 npm run dev
 ```
 
-## Services
-- Minecraft (Coal → Diamond plans)
-- FiveM (Starter → Legend)
-- Rust (Starter → Legend)
-- Discord Bots
-- VPS
+## Logo
+Upload your logo as `public/logo.png` (the purple futuristic shield works great).
 
 ## Deploy on Vercel
-1. Connect this repo to Vercel
-2. Set environment variables from `.env.example`
-3. Deploy
+Connect this repository and set the environment variables from `.env.example`.
 
-Edit prices and plans in `lib/plans.js`.
+Edit prices in `lib/plans.js`.
